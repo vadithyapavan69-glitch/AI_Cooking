@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ind-andhra-chepala-pulusu",
+    "name": "Nellore Chepala Pulusu",
+    "url": "https://images.unsplash.com/photo-1550000137490?auto=format&fit=crop&w=800&q=80",
+    "source": {
+      "source": "Curated Food Photography",
+      "originalUrl": "https://unsplash.com/food",
+      "photographer": "Food Artisan",
+      "license": "CC-BY-NC 4.0",
+      "altText": "Chepala pulusu prepared with traditional spices"
+    }
+  },
+  {
+    "id": "ind-andhra-pappu-charu",
+    "name": "Andhra Pappu Charu",
+    "url": "https://images.unsplash.com/photo-1550000178737?auto=format&fit=crop&w=800&q=80",
+    "source": {
+      "source": "Curated Food Photography",
+      "originalUrl": "https://unsplash.com/food",
+      "photographer": "Food Artisan",
+      "license": "CC-BY-NC 4.0",
+      "altText": "Pappu charu dal prepared with traditional spices"
+    }
+  },
+  {
+    "id": "ind-kashmiri-nadru-yakhni",
+    "name": "Kashmiri Nadru Yakhni (Lotus Stem in Yogurt)",
+    "url": "https://images.unsplash.com/photo-1505253758473-96b302484433?auto=format&fit=crop&w=800&q=80",
+    "source": {
+      "source": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/lotus-stem-stew-1505253758473",
+      "photographer": "Joanna Kosinska",
+      "license": "Unsplash License",
+      "altText": "Crispy sliced lotus stem in velvety Kashmiri curd and fennel gravy"
+    }
+  },
+  {
+    "id": "ind-maha-bharli-vangi",
+    "name": "Maharashtrian Bharli Vangi (Stuffed Eggplant)",
+    "url": "https://images.unsplash.com/photo-1550001127418?auto=format&fit=crop&w=800&q=80",
+    "source": {
+      "source": "Curated Food Photography",
+      "originalUrl": "https://unsplash.com/food",
+      "photographer": "Food Artisan",
+      "license": "CC-BY-NC 4.0",
+      "altText": "Bharli vangi prepared with traditional spices"
+    }
+  }
+]
